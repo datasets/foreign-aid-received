@@ -1,7 +1,7 @@
 {
   "name": "foreign-aid-received",
   "title": "Foreign Aid Received by Country since 1960",
-  "description": "Foreign aid was equal to 21% of Ukraine's national income in 2023, up from 1% in 2021. In Botswana it fell from 31% in 1966 to about 1%. Aid received each year by about 170 countries and territories, in dollars and as a share of income.",
+  "description": "Foreign aid was equal to 21% of Ukraine's national income in 2023, up from 1% in 2021. In Botswana it fell from 31% in 1966 to 1.5% in 2023. Aid received each year by about 170 countries and territories, in dollars and as a share of income.",
   "keywords": [
     "foreign aid by country",
     "aid received by country",
@@ -103,7 +103,7 @@
   "views": [
     {
       "name": "ukraine-botswana-south-korea",
-      "title": "Aid jumped from 1% of Ukraine's income in 2021 to 21% in 2023; Botswana's fell from 31% to about 1%",
+      "title": "Aid jumped from 1% of Ukraine's income in 2021 to 21% in 2023; Botswana's fell from 31% in 1966 to 1.5%",
       "description": "Foreign aid received as a percentage of national income. Military aid is not counted.",
       "resources": [
         "foreign-aid-received"
@@ -206,7 +206,7 @@
     {
       "name": "countries-2023",
       "title": "Aid was about a fifth of income in Ukraine and Somalia in 2023, and 0.1% in India",
-      "description": "Foreign aid received in 2023 as a percentage of national income, in 13 places with more than a million people.",
+      "description": "Foreign aid received in 2023 as a percentage of national income, in 14 selected countries and territories.",
       "resources": [
         "foreign-aid-received"
       ],
@@ -220,14 +220,14 @@
             "as": "yr"
           },
           {
-            "filter": "datum.yr == 2023 && indexof(['Ukraine', 'Somalia', 'Burundi', 'Afghanistan', 'West Bank and Gaza', 'Mozambique', 'Malawi', 'Rwanda', 'Uganda', 'Ethiopia', 'Kenya', 'Bangladesh', 'India'], datum.area) >= 0"
+            "filter": "datum.yr == 2023 && indexof(['Ukraine', 'Somalia', 'Burundi', 'Central African Republic', 'Afghanistan', 'West Bank and Gaza', 'Mozambique', 'Malawi', 'Rwanda', 'Uganda', 'Ethiopia', 'Kenya', 'Bangladesh', 'India'], datum.area) >= 0"
           },
           {
             "calculate": "toNumber(datum.aid_percent_of_income)",
             "as": "v"
           },
           {
-            "calculate": "datum.v < 1 ? format(datum.v, '.1f') : format(datum.v, '.0f')",
+            "calculate": "format(datum.v, '.1f')",
             "as": "lab"
           }
         ],

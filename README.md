@@ -1,11 +1,11 @@
-Foreign aid was equal to 21% of Ukraine's national income in 2023, up from 1% in 2021. In Botswana it fell from 31% in 1966 to about 1%. This dataset gives the aid received each year since 1960 by about 170 countries and territories, in dollars and as a share of national income.
+Foreign aid was equal to 21% of Ukraine's national income in 2023, up from 1% in 2021. In Botswana it fell from 31% in 1966 to 1.5% in 2023. This dataset gives the aid received each year since 1960 by about 170 countries and territories, in dollars and as a share of national income.
 
 ## What stands out
 
-- **Ukraine received more than any country in any year on record:** $39 billion in 2023, about 15% of all the world's aid that year. That does not include military aid.
-- **South Korea stopped needing aid.** It was 9% of national income in 1961 and close to nothing by the 1980s.
+- **Ukraine received more than any country in any year on record:** $39 billion in 2023, about 15% of all the world's aid that year. It would still be the record after allowing for inflation, and it does not include military aid.
+- **South Korea stopped receiving aid.** It was 9% of national income in 1961 and close to nothing by the 1980s.
 - **Fewer countries rely heavily on aid.** It was at least a tenth of income in 44 countries in 1990 and in 23 in 2023.
-- **The highest shares are in small Pacific islands and countries at war.** Aid was equal to 91% of income in Tuvalu in 2023, and 95% in Rwanda in 1994.
+- **In small places aid can rival income.** The highest share in 2023 was in Tuvalu, a Pacific island state of about 10,000 people, at 91%.
 
 ## Data
 
@@ -21,8 +21,9 @@ For who gives the aid, see [foreign aid by donor country](https://datahub.io/cor
 - **This is official development aid only.** It covers grants and cheap loans from governments and bodies such as the World Bank. It leaves out military aid, private charity and money sent home by migrants.
 - **Aid equal to 21% of income does not mean 21% of the budget.** Some aid never passes through the government, and some is spent in the donor country.
 - **Loans are counted net.** When a country repays more than it receives, the figure goes below zero, as China's does in recent years.
-- **A share can jump because income fell.** That is part of why Rwanda's was so high in 1994.
+- **A share can jump because income fell.** Rwanda's reached 95% in 1994, the year of the genocide, when aid doubled and income fell by more than half. Iraq's 142% in 1991 comes from a collapse in its estimated income.
 - **The figures stop at 2023,** so they do not show the aid cuts of 2025. Dollar figures are not adjusted for inflation.
+- **Countries appear only while donors count them as aid recipients.** South Korea's figures stop in 1999 and Ukraine's share starts in 2005. In 2023 there are figures for 136 countries and territories. The world total also includes aid not assigned to any country.
 - Some countries have dollar figures but no share, because there is no estimate of their income: Yemen in recent years is one.
 
 ## Source and licence
