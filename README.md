@@ -2,7 +2,7 @@ Foreign aid was equal to 21% of Ukraine's national income in 2023, up from 1% in
 
 ## What stands out
 
-- **Ukraine received more than any country in any year on record:** $39 billion in 2023, about 15% of all the world's aid that year. It would still be the record after allowing for inflation, and it does not include military aid.
+- **Ukraine received $39 billion in 2023, a record at the time,** even after allowing for inflation. That was about 15% of all the world's aid that year, and it does not include military aid. The OECD's first figures for 2025 are higher still, [about $45 billion](https://www.norway.no/no/missions/oecd-unesco/norge-oecd-unesco/nyheter-arr/historisk-fall-i-offisiell-utviklingsbistand-oda-i-2025.-norge-na-eneste-giver-over-1--av-bni/).
 - **South Korea stopped receiving aid.** It was 9% of national income in 1961 and close to nothing by the 1980s.
 - **Fewer countries rely heavily on aid.** It was at least a tenth of income in 44 countries in 1990 and in 23 in 2023.
 - **In small places aid can rival income.** The highest share in 2023 was in Tuvalu, a Pacific island state of about 10,000 people, at 91%.
